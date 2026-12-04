@@ -10,6 +10,8 @@ dependencies:
   flutter_colorpicker:
     path: ../
 
+  material_ui: any
+  cupertino_ui: any
 dev_dependencies:
   flutter_lints: ^1.0.0
 
